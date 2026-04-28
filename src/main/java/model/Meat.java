@@ -1,8 +1,8 @@
 package model;
 import model.Food;
 public class Meat extends Food implements Discountable {
-    public Meat(int amount, double price, boolean isVegetarian) {
-        super(amount, price, isVegetarian);
+    public Meat(int amount, double price) {
+        super(amount, price, false);
     }
     @Override
     public double getDiscount(){
